@@ -1,0 +1,27 @@
+body {
+    width: 1200px;
+    background-color:rgb(22, 146, 204);
+    margin: 15px auto;
+    border: 1px solid black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#sidebarA {
+    width: 350px;
+    height: auto;
+    float: left;
+    border-right: 2px solid red;
+}
+main {
+    width: 350px;
+    float: left;
+}
+#sidebarB {
+    width: 350px;
+    height: auto;
+    float: right;
+    border-left: 2px solid red;
+}
+img {
+    height: 300px;
+    width: auto;
+}
